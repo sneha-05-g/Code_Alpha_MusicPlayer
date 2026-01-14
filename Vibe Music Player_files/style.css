@@ -1,0 +1,88 @@
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+.player {
+  background: rgba(0,0,0,0.3);
+  padding: 25px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  animation: fadeIn 1s ease;
+}
+
+h1 {
+  margin-bottom: 15px;
+  color: #ffdd57;
+}
+
+.song-info h2 {
+  margin: 5px 0;
+  font-size: 20px;
+}
+
+.progress-container {
+  background: rgba(255,255,255,0.2);
+  height: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+.progress {
+  background: #ffdd57;
+  height: 100%;
+  width: 0%;
+  border-radius: 10px;
+}
+
+.controls button {
+  background: #ffdd57;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s;
+}
+
+.controls button:hover {
+  transform: scale(1.2);
+}
+
+.volume input {
+  width: 100px;
+}
+
+.playlist {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+.playlist li {
+  padding: 6px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.playlist li:hover,
+.playlist .active {
+  background: #ffdd57;
+  color: black;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
